@@ -1,99 +1,95 @@
-## zuber-taxi-analysis
-Análisis de viajes de taxi en Chicago – Zuber 🚕
-
-## Proyecto aprobado | TripleTen – Bootcamp de Data Science
+## 🚕 Análisis de viajes de taxi en Chicago – Zuber
 
 ## 📌  Descripción del proyecto
 
-Zuber es una empresa de viajes compartidos que planea iniciar operaciones en Chicago. El objetivo de este proyecto fue analizar el mercado de taxis de la ciudad, identificar patrones de competencia y movilidad, y evaluar las diferencias en la duración de los viajes según las condiciones meteorológicas.
+Proyecto de análisis de datos desarrollado como parte de mi formación en Data Science en TripleTen.
+
+Zuber es una empresa de viajes compartidos que planea iniciar operaciones en Chicago. El objetivo del análisis es identificar patrones de movilidad, estudiar el comportamiento de las empresas competidoras y evaluar si las condiciones meteorológicas influyen en la duración de los viajes.
 
 ## 🎯 Objetivos
 
 Identificar las empresas de taxis con mayor cantidad de viajes.
 
-Determinar los barrios con mayor promedio de viajes finalizados.
+Reconocer los barrios con mayor actividad de transporte.
 
-Analizar las condiciones meteorológicas.
+Analizar patrones de movilidad en Chicago.
 
-Comparar la duración de los viajes entre Loop y el Aeropuerto Internacional O'Hare.
-
-Formular y comprobar una hipótesis estadística sobre la duración de los viajes.
+Evaluar si existe una diferencia estadísticamente significativa en la duración de los viajes según las condiciones meteorológicas.
 
 ## 🛠️ Herramientas y tecnologías
 
-Python
+Python: desarrollo del análisis.
 
-Pandas
+Pandas: limpieza, transformación y manipulación de datos.
 
-Matplotlib
+Matplotlib: visualización de datos.
 
-SciPy
+SciPy: pruebas estadísticas.
 
-Jupyter Notebook
+SQL: consulta y exploración de datos.
 
-## 📊 Desarrollo del análisis
+Jupyter Notebook: desarrollo y documentación del análisis.
 
-1. Análisis de empresas de taxis
-Se analizaron 64 empresas de taxis correspondientes al 15 y 16 de noviembre de 2017, identificando a Flash Cab como la empresa con mayor actividad, con 19.558 viajes.
+## 🔍 Desarrollo del proyecto
 
-2. Análisis de barrios
+1. Exploración y preparación de datos
 
-Se analizaron 94 barrios de Chicago para identificar los principales destinos de los pasajeros. Los diez barrios principales concentran el 76,69 % del promedio total de viajes finalizados.
+Revisión de la estructura de los conjuntos de datos, identificación de inconsistencias, tratamiento de registros duplicados y preparación de la información para el análisis.
 
-3. Análisis de condiciones meteorológicas
+2. Análisis exploratorio de datos (EDA)
 
-Se estudiaron los viajes realizados los sábados de noviembre de 2017 entre Loop y el Aeropuerto Internacional O'Hare.
+Análisis de las empresas de taxis, los barrios de destino y los patrones de movilidad para identificar tendencias relevantes.
 
-Se realizó limpieza de datos, eliminando 197 registros duplicados y excluyendo 6 viajes con duración igual a cero. La muestra final quedó conformada por 865 registros:
+3. Prueba de hipótesis
 
-Condiciones desfavorables (Bad): 148 viajes.
+Se evaluó si la duración promedio de los viajes realizados los sábados desde Loop hasta el Aeropuerto Internacional O'Hare presenta diferencias según las condiciones meteorológicas.
 
-Condiciones favorables (Good): 717 viajes.
+Se formularon dos hipótesis:
 
-4. Prueba de hipótesis
+Hipótesis nula (H₀): la duración promedio de los viajes es igual en ambos grupos.
 
-Se aplicó la prueba de Levene para evaluar la igualdad de varianzas y posteriormente la prueba t de Student para dos muestras independientes.
+Hipótesis alternativa (H₁): la duración promedio de los viajes es diferente entre ambos grupos.
 
-## 📈 Principales resultados
+Se aplicó una prueba t de Student para dos muestras independientes, con un nivel de significancia de 0,05.
 
-Flash Cab registró 19.558 viajes, liderando el grupo de empresas analizadas.
+## 📊 Resultados principales
 
-Los barrios Loop, River North y Streeterville presentaron los mayores promedios de viajes finalizados.
+Después de la depuración se trabajó con 865 registros:
 
-Los viajes en condiciones desfavorables registraron una duración promedio de 40,15 minutos.
+Condiciones meteorológicas desfavorables (Bad): 148 registros.
 
-Los viajes en condiciones favorables registraron una duración promedio de 34,15 minutos.
+Condiciones meteorológicas favorables (Good): 717 registros.
 
-La diferencia entre ambos promedios fue de 6 minutos (17,57 %).
+Duración promedio en condiciones desfavorables: 40,15 minutos.
 
-Resultado estadístico:
+Duración promedio en condiciones favorables: 34,15 minutos.
 
-Prueba de Levene: p = 0,81952.
+Diferencia observada: aproximadamente 6 minutos.
 
-Estadístico t: 5,29148.
+Resultado de la prueba estadística:
 
-Valor p: 1,5394e-07.
+Estadístico t: 5,3023.
 
-Nivel de significación: 0,05.
+Valor p: 2,8592 × 10⁻⁷.
 
-Se rechazó la hipótesis nula y se encontró evidencia estadística de diferencias en la duración promedio de los viajes según las condiciones meteorológicas.
+Nivel de significancia: 0,05.
 
-Los resultados muestran una asociación entre las condiciones meteorológicas desfavorables y mayores tiempos de desplazamiento, sin demostrar que el clima sea la única causa.
+Como el valor p es inferior al nivel de significancia establecido, se rechazó la hipótesis nula. Los resultados muestran evidencia de una diferencia estadísticamente significativa en la duración promedio de los viajes entre ambos grupos.
 
-## 💡 Conclusiones y recomendaciones
+## 💡 Conclusión
 
-El análisis permitió identificar los principales competidores del mercado de taxis de Chicago, reconocer los barrios con mayor promedio de viajes finalizados y comprobar diferencias estadísticamente significativas en los tiempos de desplazamiento según las condiciones meteorológicas.
+El análisis permitió identificar patrones de movilidad y competencia en el mercado de taxis de Chicago. Además, la prueba estadística evidenció diferencias en la duración promedio de los viajes según las condiciones meteorológicas.
 
-Se recomienda considerar estos resultados para la planificación operativa, el análisis de la competencia y la estimación de los tiempos de viaje de Zuber.
+Este proyecto permitió aplicar técnicas de limpieza de datos, análisis exploratorio, visualización e inferencia estadística para responder preguntas de negocio a partir de datos.
 
-## 📁 Contenido del repositorio
+## 📁 Archivo del proyecto
 
-notebook.ipynb: desarrollo del análisis, procesamiento de datos, visualizaciones, pruebas estadísticas y conclusiones.
+notebook.ipynb: notebook con el desarrollo del análisis, las visualizaciones y la prueba de hipótesis.
 
-Nota: Los conjuntos de datos originales fueron proporcionados por TripleTen y se utilizaron desde el entorno de trabajo del bootcamp. Para reproducir el notebook fuera de ese entorno será necesario disponer de los archivos CSV y adaptar sus rutas de lectura.
+## 👩‍💻 Autora
 
-## 🎓 Formación
+Laura Sánchez
 
-Proyecto desarrollado como parte del Bootcamp de Data Science de TripleTen.
+Contadora Pública | Data Analytics en formación.
 
-Estado: Proyecto aprobado en la segunda iteración de revisión.
+GitHub: LauraSanchez-cmyk
